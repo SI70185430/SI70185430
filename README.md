@@ -16,11 +16,12 @@
 **主な機能：** 蔵書検索・保管場所の確認・貸出・予約・返却  
 [リポジトリ](https://github.com/SI70185430/decentralized_library_app) · [画面例（GIF・画像）](https://github.com/SI70185430/decentralized_library_app#機能一覧)
 
-### Kanbanタスク管理 <picture><img alt="TUI" src="https://img.shields.io/badge/TUI-7450ab?style=flat-square" /></picture>
+### かんばん式タスク管理TUI <picture><img alt="TUI" src="https://img.shields.io/badge/TUI-7450ab?style=flat-square" /></picture>
 
-ターミナルでタスクをKanban形式で管理するアプリ。
+プロジェクトごとのタスクを端末のかんばんボードに並べ、進捗をひと目で把握できるツールです。
 
-**開発状況：** 配布方法を整備中
+**主な機能：** タスクの作成・編集、優先度の設定、列間の移動・並べ替え  
+[リポジトリ](https://github.com/SI70185430/kanban-tui)
 
 ## Tech Stack
 
@@ -43,10 +44,16 @@
   </tr>
   <tr>
     <td><strong>データベース</strong></td>
-    <td><picture><img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-24283b?style=flat-square&amp;logo=postgresql&amp;logoColor=7dcfff" /></picture></td>
+    <td>
+      <picture><img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-24283b?style=flat-square&amp;logo=postgresql&amp;logoColor=7dcfff" /></picture>
+      <picture><img alt="SQLite" src="https://img.shields.io/badge/SQLite-24283b?style=flat-square&amp;logo=sqlite&amp;logoColor=7dcfff" /></picture>
+    </td>
   </tr>
   <tr>
     <td><strong>TUI</strong></td>
-    <td><picture><img alt="Rust" src="https://img.shields.io/badge/Rust-24283b?style=flat-square&amp;logo=rust&amp;logoColor=ff9e64" /></picture></td>
+    <td>
+      <picture><img alt="Rust" src="https://img.shields.io/badge/Rust-24283b?style=flat-square&amp;logo=rust&amp;logoColor=ff9e64" /></picture>
+      <picture><img alt="Ratatui" src="https://img.shields.io/badge/Ratatui-24283b?style=flat-square" /></picture>
+    </td>
   </tr>
 </table>
