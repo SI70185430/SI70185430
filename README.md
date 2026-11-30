@@ -8,14 +8,14 @@
 
 ## Projects
 
-### [分散型図書館管理アプリ GitHub ↗](https://github.com/SI70185430/decentralized_library_app) <picture><img alt="Web App" src="https://img.shields.io/badge/Web%20App-345db3?style=flat-square" /></picture>
+### [分散型図書館管理アプリ（GitHub）](https://github.com/SI70185430/decentralized_library_app) <picture><img alt="Web App" src="https://img.shields.io/badge/Web%20App-345db3?style=flat-square" /></picture>
 
 社内に点在する蔵書を一つの図書館として利用できる、スマートフォン向けのWebアプリ。  
 開発訓練で提示された要件をもとに、要件定義から設計・実装まで行いました。
 
 **主な機能：** 蔵書検索・保管場所の確認・貸出・予約・返却
 
-### [かんばん式タスク管理TUI GitHub ↗](https://github.com/SI70185430/kanban-tui) <picture><img alt="TUI" src="https://img.shields.io/badge/TUI-7450ab?style=flat-square" /></picture>
+### [かんばん式タスク管理TUI（GitHub）](https://github.com/SI70185430/kanban-tui) <picture><img alt="TUI" src="https://img.shields.io/badge/TUI-7450ab?style=flat-square" /></picture>
 
 プロジェクトごとのタスクを端末のかんばんボードに並べ、進捗をひと目で把握できるツールです。
 
