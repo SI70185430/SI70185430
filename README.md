@@ -8,20 +8,18 @@
 
 ## Projects
 
-### 分散型図書館管理アプリ <picture><img alt="Web App" src="https://img.shields.io/badge/Web%20App-345db3?style=flat-square" /></picture>
+### [分散型図書館管理アプリ <sup>GitHub ↗</sup>](https://github.com/SI70185430/decentralized_library_app) <picture><img alt="Web App" src="https://img.shields.io/badge/Web%20App-345db3?style=flat-square" /></picture>
 
 社内に点在する蔵書を一つの図書館として利用できる、スマートフォン向けのWebアプリ。  
 開発訓練で提示された要件をもとに、要件定義から設計・実装まで行いました。
 
-**主な機能：** 蔵書検索・保管場所の確認・貸出・予約・返却  
-[リポジトリ](https://github.com/SI70185430/decentralized_library_app) · [画面例（GIF・画像）](https://github.com/SI70185430/decentralized_library_app#機能一覧)
+**主な機能：** 蔵書検索・保管場所の確認・貸出・予約・返却
 
-### かんばん式タスク管理TUI <picture><img alt="TUI" src="https://img.shields.io/badge/TUI-7450ab?style=flat-square" /></picture>
+### [かんばん式タスク管理TUI <sup>GitHub ↗</sup>](https://github.com/SI70185430/kanban-tui) <picture><img alt="TUI" src="https://img.shields.io/badge/TUI-7450ab?style=flat-square" /></picture>
 
 プロジェクトごとのタスクを端末のかんばんボードに並べ、進捗をひと目で把握できるツールです。
 
-**主な機能：** タスクの作成・編集、優先度の設定、列間の移動・並べ替え  
-[リポジトリ](https://github.com/SI70185430/kanban-tui)
+**主な機能：** タスクの作成・編集、優先度の設定、列間の移動・並べ替え
 
 ## Tech Stack
 
